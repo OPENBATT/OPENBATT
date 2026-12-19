@@ -1,0 +1,85 @@
+{
+  "name": "solidcraft-opener",
+  "displayName": "Open in SolidCraft",
+  "publisher": "OPENBATT",
+  "version": "0.3.0",
+  "description": "Open local .sc files in SolidCraft on Linux, macOS and Windows.",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "extensionKind": [
+    "ui"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "openbatt.solidcraftOpener",
+        "displayName": "SolidCraft",
+        "selector": [
+          {
+            "filenamePattern": "*.[sS][cC]"
+          }
+        ],
+        "priority": "option"
+      }
+    ],
+    "configuration": {
+      "title": "Open in SolidCraft",
+      "properties": {
+        "solidcraftOpener.linuxExecutable": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "Absolute path to the SolidCraft executable or AppImage. Leave empty to search PATH and Flatpak."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "openbatt.solidcraftOpener.open",
+        "title": "Open in SolidCraft"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "openbatt.solidcraftOpener.open",
+          "when": "resourceScheme == file && resourceExtname =~ /^\\.sc$/i",
+          "group": "navigation@2"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "openbatt.solidcraftOpener.open",
+          "when": "false"
+        }
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OPENBATT/OPENBATT.git",
+    "directory": "tools/vscode/solidcraft-opener"
+  },
+  "bugs": {
+    "url": "https://github.com/OPENBATT/OPENBATT/issues"
+  },
+  "categories": [
+    "Other"
+  ],
+  "files": [
+    "extension.js"
+  ],
+  "keywords": [
+    "SolidCraft",
+    "sc",
+    "CAD",
+    "opener"
+  ]
+}
