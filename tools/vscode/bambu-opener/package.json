@@ -1,9 +1,9 @@
 {
   "name": "bambu-opener",
   "displayName": "Open in Bambu Studio",
-  "description": "Open local .3mf files in Bambu Studio on Linux, macOS and Windows.",
+  "description": "Double-click local .3mf files in VS Code Explorer to open them in Bambu Studio on Windows, macOS or Linux.",
   "publisher": "OPENBATT",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -26,7 +26,7 @@
             "filenamePattern": "*.3[mM][fF]"
           }
         ],
-        "priority": "option"
+        "priority": "default"
       }
     ],
     "commands": [
@@ -75,12 +75,20 @@
   ],
   "files": [
     "extension.js",
-    "open-bambu.sh"
+    "open-bambu.sh",
+    "icon.png",
+    "demo.gif"
   ],
   "keywords": [
     "Bambu Studio",
-    "3mf",
-    "CAD",
-    "opener"
-  ]
+    "3MF",
+    "3D printing",
+    "slicer",
+    "open externally"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#11281B",
+    "theme": "dark"
+  }
 }

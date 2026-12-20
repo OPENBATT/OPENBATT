@@ -1,20 +1,14 @@
-# Open in Bambu Studio
+![Double-click a .3mf file in VS Code to open it in Bambu Studio](https://raw.githubusercontent.com/OPENBATT/OPENBATT/main/tools/vscode/bambu-opener/demo.gif)
 
-Right-click a local `.3mf` file in the VS Code Explorer and choose **Open in Bambu Studio**. This lets you keep another slicer as the system default.
+## Editor preferences
 
-## Optional single-click opening
+This extension registers Bambu Studio as a default editor in VS Code. An explicit VS Code editor association takes precedence. If several editors claim the same files, VS Code may ask you to choose.
 
-Use **Open With…** to select Bambu Studio for one file. To make it the default, merge this entry into your VS Code user settings.
+To keep using a different editor, choose **Open With… → Configure Default Editor** in Explorer. For a one-off launch, right-click the file and choose **Open in Bambu Studio**.
 
-```json
-{
-  "workbench.editorAssociations": {
-    "*.3mf": "openbatt.bambuOpener"
-  }
-}
-```
+The extension leaves your operating system defaults unchanged and launches Bambu Studio directly.
 
-Remove the entry to restore the previous behaviour. With this association VS Code may open the desktop app when previewing files too.
+If Explorer opens previews with one click, that click can also launch Bambu Studio.
 
 ## Requirements
 
