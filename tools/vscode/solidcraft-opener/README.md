@@ -1,20 +1,14 @@
-# Open in SolidCraft
+![Double-click a .sc file in VS Code to open it in SolidCraft](https://raw.githubusercontent.com/OPENBATT/OPENBATT/main/tools/vscode/solidcraft-opener/demo.gif)
 
-Right-click a local `.sc` file in the VS Code Explorer and choose **Open in SolidCraft**. Scala scripts also use this suffix. Keep the right-click command if you work with both formats.
+## Editor preferences
 
-## Optional single-click opening
+This extension registers SolidCraft as a default editor in VS Code. An explicit VS Code editor association takes precedence. If several editors claim the same files, VS Code may ask you to choose.
 
-Use **Open With…** to select SolidCraft for one file. To make it the default, merge this entry into your VS Code user settings.
+To keep using a different editor, choose **Open With… → Configure Default Editor** in Explorer. For a one-off launch, right-click the file and choose **Open in SolidCraft**.
 
-```json
-{
-  "workbench.editorAssociations": {
-    "*.sc": "openbatt.solidcraftOpener"
-  }
-}
-```
+The extension leaves your operating system defaults unchanged and launches SolidCraft directly.
 
-Remove the entry to restore the previous behaviour. With this association VS Code may open the desktop app when previewing files too.
+If Explorer opens previews with one click, that click can also launch SolidCraft. For Scala scripts, set the default editor for `*.sc` in VS Code to your preferred editor.
 
 ## Requirements
 

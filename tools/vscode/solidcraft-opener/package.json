@@ -2,8 +2,8 @@
   "name": "solidcraft-opener",
   "displayName": "Open in SolidCraft",
   "publisher": "OPENBATT",
-  "version": "0.3.0",
-  "description": "Open local .sc files in SolidCraft on Linux, macOS and Windows.",
+  "version": "1.0.0",
+  "description": "Double-click local .sc files in VS Code Explorer to open them in SolidCraft on Windows, macOS or Linux.",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -26,7 +26,7 @@
             "filenamePattern": "*.[sS][cC]"
           }
         ],
-        "priority": "option"
+        "priority": "default"
       }
     ],
     "configuration": {
@@ -74,12 +74,20 @@
     "Other"
   ],
   "files": [
-    "extension.js"
+    "extension.js",
+    "icon.png",
+    "demo.gif"
   ],
   "keywords": [
     "SolidCraft",
-    "sc",
+    "SC",
     "CAD",
-    "opener"
-  ]
+    "parametric modeling",
+    "open externally"
+  ],
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#132332",
+    "theme": "dark"
+  }
 }

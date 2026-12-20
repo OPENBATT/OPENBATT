@@ -101,3 +101,13 @@ for (const [key, ext, exe, id] of [
     }
   });
 }
+
+for (const [key, pattern] of [['solidcraft', '*.[sS][cC]'], ['bambu', '*.3[mM][fF]']]) {
+  test(key + ' registers a default editor with the existing association ID', () => {
+    const {contributes} = require('./' + key + '-opener/package.json');
+    const [editor] = contributes.customEditors;
+    assert.equal(editor.priority, 'default');
+    assert.equal(editor.viewType, 'openbatt.' + key + 'Opener');
+    assert.deepEqual(editor.selector, [{filenamePattern: pattern}]);
+  });
+}

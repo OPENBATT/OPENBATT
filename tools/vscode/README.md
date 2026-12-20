@@ -1,13 +1,13 @@
 # VS Code openers
 
-Right-click a local file in a trusted VS Code workspace to open it in the desktop application. Install each application separately. The extensions support Linux, macOS and Windows.
+Double-click a supported local file in a trusted VS Code workspace to open it in the desktop application. Install each application separately. The extensions support Linux, macOS and Windows.
 
-| Extension | File | Optional default editor ID |
+| Extension | File | Default editor ID |
 | --- | --- | --- |
 | [Open in Bambu Studio](bambu-opener/) | `.3mf` | `openbatt.bambuOpener` |
 | [Open in SolidCraft](solidcraft-opener/) | `.sc` | `openbatt.solidcraftOpener` |
 
-The individual guides cover automatic opening and Linux executable settings. Disable any previous `openbatt-local` opener for the same file type before trying the public build.
+The individual guides cover editor preferences and Linux executable settings. Disable any previous `openbatt-local` opener for the same file type before trying the public build.
 
 ## Build and review
 
@@ -21,7 +21,7 @@ for app in bambu-opener solidcraft-opener; do
 done
 ```
 
-The tests simulate platform launchers. For a desktop check, install the packages via **Extensions → Install from VSIX**. Try the Explorer menu, Open With and optional default behaviour on a local file whose path contains spaces. Confirm the launcher opens the correct file once, leaves unrelated tabs open and reports a missing application clearly.
+The tests simulate platform launchers. For a desktop check, install the packages via **Extensions → Install from VSIX**. Try the Explorer menu, Open With and double-click opening on a local file whose path contains spaces. Check that setting a VS Code user association to the Text Editor (`default`) keeps the file in VS Code. Confirm the launcher opens the correct file once, leaves unrelated tabs open and reports a missing application clearly.
 
 ## Maintainers
 
